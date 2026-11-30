@@ -4,7 +4,7 @@
 
 > A curated list of verified open-source clients, SDKs, dev tools and protocol code for BNB Smart Chain and opBNB.
 
-![Tools](https://img.shields.io/badge/tools-11-6366f1?style=for-the-badge)
+![Tools](https://img.shields.io/badge/tools-10-6366f1?style=for-the-badge)
 [![Categories](https://img.shields.io/badge/categories-4-0ea5e9?style=for-the-badge)](#contents)
 [![Combined stars](https://img.shields.io/badge/combined_stars-17.8k-f59e0b?style=for-the-badge&logo=github)](#-leaderboard)
 [![Stars](https://img.shields.io/github/stars/EdisonTKPcom/Awesome-Craft-BSC?style=for-the-badge&color=22c55e)](https://github.com/EdisonTKPcom/Awesome-Craft-BSC/stargazers)
@@ -90,11 +90,10 @@ pie showData
 - [BNB Evolution Proposals](https://github.com/bnb-chain/BEPs) - The official design and specification repository for BNB Chain. ![Stars](https://img.shields.io/github/stars/bnb-chain/BEPs?style=flat-square&label=%E2%AD%90)
 - [bsc-genesis-contract](https://github.com/bnb-chain/bsc-genesis-contract) - Official genesis contracts for BNB Smart Chain. Confirm the repository licence file; GitHub may report a non-standard or unmatched licence. ![Stars](https://img.shields.io/github/stars/bnb-chain/bsc-genesis-contract?style=flat-square&label=%E2%AD%90)
 - [example-hub](https://github.com/bnb-chain/example-hub) - Official frontend, agent-kit and smart-contract examples for BNB Chain developers. ![Stars](https://img.shields.io/github/stars/bnb-chain/example-hub?style=flat-square&label=%E2%AD%90)
-- [javascript-sdk](https://github.com/bnb-chain/javascript-sdk) - A JavaScript SDK originally aimed at BNB Beacon Chain. Confirm whether it matches the Smart Chain or Beacon Chain APIs you need before using it in a new project. ![Stars](https://img.shields.io/github/stars/bnb-chain/javascript-sdk?style=flat-square&label=%E2%AD%90)
+- [javascript-sdk](https://github.com/bnb-chain/javascript-sdk) - A JavaScript SDK originally aimed at BNB Beacon Chain. Confirm whether it matches the Smart Chain or Beacon Chain APIs you need before using it in a new project. Stale: last push 2025-04-03, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/bnb-chain/javascript-sdk?style=flat-square&label=%E2%AD%90)
 
 ## DEX and protocol code
 
-- [PancakeSwap pancake-frontend](https://github.com/pancakeswap/pancake-frontend) - The PancakeSwap web frontend, a major BNB Chain DEX UI. Review the repository licence and notice that frontend code is not the same as audited on-chain contracts. ![Stars](https://img.shields.io/github/stars/pancakeswap/pancake-frontend?style=flat-square&label=%E2%AD%90)
 - [PancakeSwap v3 contracts](https://github.com/pancakeswap/pancake-v3-contracts) - PancakeSwap v3 smart contracts. Deploying or forking DEX contracts carries financial risk and needs an independent audit. Confirm the current licence before a commercial fork. ![Stars](https://img.shields.io/github/stars/pancakeswap/pancake-v3-contracts?style=flat-square&label=%E2%AD%90)
 
 ## Security and related tooling
